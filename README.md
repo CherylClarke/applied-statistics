@@ -1,5 +1,3 @@
-# applied-statistics
-
 # Applied Statistics
 
 **Author:** Cheryl Clarke  
